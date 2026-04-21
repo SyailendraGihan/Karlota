@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <!-- <meta http-equiv="Content-Security-Policy" content="style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com;"> -->
+
+    <title>Layanan Konsultasi Online - Pusbin JFA</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+
+    <!-- Favicons -->
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/adminlte/dist/img/pusbin.png" rel="icon">
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/img/bpkp.png" rel="apple-touch-icon">
+
+    <!-- Google Fonts -->
+    <!-- <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet"> -->
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/fonts/google-font.css" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/remixicon/remixicon.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://pusbinjfa.bpkp.go.id/konsultasi/adminlte/plugins/fontawesome-free/css/all.min.css">
+
+    <!-- Bootsrap-->
+     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    
+     <!-- Template Main CSS File -->
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/css/style.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/css/searchbox.css" />
+
+    <!--  -->
+    <link href="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/css/sweetalert2.min.css" rel="stylesheet">
+    <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/js/sweetalert.min.js"></script>
+    <!--  -->
+
+    <!-- Google tag (gtag.js) DSU -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-41NY94SSVK"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-41NY94SSVK');
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZE7KD8CBZC"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-ZE7KD8CBZC');
+    </script>
+
+    <!-- =======================================================
+  * Template Name: Vesperr - v4.7.0
+  * Template URL: https://bootstrapmade.com/vesperr-free-bootstrap-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+    <style>
+        /* untuk menghilangkan spinner  */
+
+        .spinner {
+            display: none;
+        }
+    </style>
+    <style>
+        .input-icons i {
+            position: absolute;
+        }
+
+        .input-icons {
+            width: 100%;
+            margin-bottom: 10px;
+        }
+
+        .icon {
+            padding: 10px;
+            min-width: 40px;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+
+    <!-- <script src="https://code.jquery.com/jquery-3.5.1.min.js" crossorigin="anonymous"></script> -->
+    <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/jquery/jquery-3.5.1.min.js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script> -->
+    <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/js/popper.min.js"></script>
+
+    <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous"> -->
+    <!-- <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script> -->
+    <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/js/bootstrap.min.js"></script>
+
+    <!-- <link href="https://cdn.jsdelivr.net/npm/summernote@0.8.18/dist/summernote-bs4.min.css" rel="stylesheet"> -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/summernote@0.8.18/dist/summernote-bs4.min.js"></script> -->
+    <!-- summernote -->
+    <link rel="stylesheet" href="https://pusbinjfa.bpkp.go.id/konsultasi/adminlte/plugins/summernote/summernote-bs4.min.css">
+    <script src="https://pusbinjfa.bpkp.go.id/konsultasi/adminlte/plugins/summernote/summernote-bs4.min.js"></script>
+</head>
+
+<body>
+
+    
+    <!-- ======= Header ======= -->
+    <header id="header" class="fixed-top d-flex align-items-center">
+        <div class="container d-flex align-items-center justify-content-between">
+
+            <div class="logo">
+                <h1><a href="konsultasi/konsul_online"><img src="vesperassets/img/logobpkp.png" alt="" class="img-fluid"></a>
+                </h1>
+            </div>
+
+            <nav id="navbar" class="navbar">
+                <ul>
+                    <li><a class="nav-link scrollto active" href="#hero">Beranda</a></li>
+                    <li><a class="nav-link scrollto" href="#about">Tentang</a></li>
+                    <!-- <li><a class="nav-link scrollto " href="#services">FAQ</a></li> -->
+                    <!-- <li><a class="nav-link scrollto" href="#team">Team</a></li> -->
+                    <!-- <li><a class="nav-link scrollto" href="#pricing">Pricing</a></li> -->
+                    <li><a class="getstarted scrollto" href="#faq">FAQ</a></li>
+                    <li><a class="nav-link scrollto" href="#form">Formulir Konsultasi</a></li>
+                    <li><a class="nav-link scrollto" href="#services">Layanan</a></li>
+                </ul>
+                <i class="bi bi-list mobile-nav-toggle"></i>
+            </nav>
+            <!-- .navbar -->
+
+        </div>
+    </header>
+    <!-- End Header -->
+
+
+    <!-- ======= Hero Section ======= -->
+<section id="hero" class="text-center">
+    <img src="vesperassets/img/gambar1.png" 
+         class="img-fluid animated mb-8" 
+         alt="logo" 
+         style="max-width: 200px;">
+
+    <h1 class="fw-bold mb-2">KARLOTA</h1>
+    <h2 class="fs-5 mb-2">Sistem Informasi Anda Bertanya Kami Menjawab</h2>
+    <p class="fw-semibold mb-4">Perwakilan BPKP Provinsi Maluku Utara</p>
+  
+  <!-- Wave 
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+    <path fill="#ffffff" fill-opacity="1"
+      d="M0,96L48,85.3C96,75,192,53,288,58.7C384,64,480,96,576,96C672,96,768,64,864,80C960,96,1056,160,1152,154.7C1248,149,1344,75,1392,37.3L1440,0L1440,320L0,320Z">
+    </path>
+  </svg>-->
+</section>
+    
+    
+    <!--<section class="d-flex align-items-center ">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 pt-5 pt-lg-0 order-2 order-lg-1 d-flex flex-column justify-content-center">
+                    <h1 data-aos="fade-up">Media Layanan Konsultasi <i>Online</i></h1>
+                    <h2 data-aos="fade-up" data-aos-delay="400">Pusat Pembinaan Jabatan Fungsional Auditor</h2>
+                    </div>
+                <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="fade-left" data-aos-delay="200">
+                    <img src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/img/hero-img.png" class="img-fluid animated" alt="">
+                </div>
+            </div>
+        </div>-->
+
+    </section>
+    <!-- End Hero -->
+
+    <br>
+    <br>
+    <main id="main">
+        <div class="row">
+            <div class="col-md-2"></div>
+            <div class="col-md-8">
+            </div>
+            <div class="col-md-2"></div>
+        </div>
+
+        <!-- ======= About Us Section ======= -->
+        <section id="about" class="about section-bg">
+            <div class="container">
+
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Tentang Konsultasi <i>Online</i></h2>
+                </div>
+
+                <div class="row content">
+                    <div class="col-lg-12" data-aos="fade-up" data-aos-delay="150">
+                        <p>
+                            Aplikasi Konsultasi Online adalah media layanan konsultasi terkait permasalahan ke-JFA-an yang disediakan oleh Pusat Pembinaan Jabatan Fungsional Auditor. Berikut adalah tahapan dalam melakukan konsultasi online :
+                        </p>
+                        <ul>
+                            <li><i class="ri-check-double-line"></i> 1. Pastikan untuk melihat pada halaman FAQ terkait pertanyaan yang akan ditanyakan sebelum mengisi formulir konsultasi</li>
+                            <li><i class="ri-check-double-line"></i> 2. Jika pertanyaan yang ingin ditanyakan tidak terdapat pada FAQ, Penanya mengisi formulir isian konsultasi online secara lengkap pada halaman ini (menyertakan nama, nip, dan unit kerja)</li>
+                            <li><i class="ri-check-double-line"></i> 3. Disarankan penanya menyampaikan pertanyaan secara lengkap agar langsung mendapat jawaban secara lengkap (terhindar dari waktu menunggu jawaban atas pertanyaan susulan)</li>
+                            <li><i class="ri-check-double-line"></i> 4. Jawaban akan diberikan dalam waktu maksimal 1x24 jam sejak pertanyaan terkirim dalam waktu hari kerja</li>
+                            <li><i class="ri-check-double-line"></i> 5. Notifikasi jawaban akan dikirimkan oleh sistem ke email penanya</li>
+                            <li><i class="ri-check-double-line"></i> 6. Setelah mendapat jawaban yang diinginkan, pastikan untuk klik tombol SELESAI/CLOSED dan memberikan rating terkait konsultasi yang telah diberikan</li>
+                            <li><i class="ri-check-double-line"></i> 7. Proses konsultasi akan berakhir secara otomatis oleh sistem setelah jawaban terkirim pada penanya dalam waktu 1x24 jam</li>
+                            <li><i class="ri-check-double-line"></i> 8. Segala bentuk konsultasi pada Pusbin JFA hanya dilakukan secara online melalui aplikasi ini dan tidak dipungut biaya</li>
+                        </ul>
+                    </div>
+                    <br>
+                    <br>
+                    <div class="row content">
+                        <div class="col-lg-12" data-aos="fade-up" data-aos-delay="150">
+                            <hr>
+                            <label>Klik tombol di bawah ini untuk <i>download</i> Materi Penerapan JFA</label>
+                            <br>
+                            <br>
+                            <a href="https://drive.google.com/drive/u/0/folders/1kthm4i_QucWlPfCL_lOXc4NzSIcszaoe" class="btn btn-info">Materi Penerapan JFA</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- End About Us Section -->
+
+
+        <!-- ======= FAQ Section ======= -->
+        <section id="faq" class="features">
+            <div class="container">
+
+                <div class="section-title" data-aos="fade-up">
+                    <h2><i>Frequently Asked Questions</i></h2>
+                    <p>Silakan klik layanan yang diinginkan untuk melihat daftar pertanyaan dan jawaban dari layanan terkait atau Anda dapat mengetikkan kata kunci dari pertanyaan yang ingin Anda cari.</p>
+                    <br>
+                    <div class="row">
+                        <div class="col-md-2"></div>
+                        <div class="col-md-8">
+                            <form action="https://pusbinjfa.bpkp.go.id/konsultasi/hasilpencarian" method="get">
+                                <div class="row">
+                                    <div class="col-md-2"></div>
+                                    <div class="col-md-8">
+                                        <div class="col-rt-3">
+                                            <div class="sb-example-1">
+                                                <div class="search">
+                                                    <input type="text" class="searchTerm" placeholder="Apa yang ingin Anda cari?" name="keyword">
+                                                    <button type="submit" class="searchButton">
+                                          <i class="fa fa-search"></i>
+                                       </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-2"></div>
+                                </div>
+                                <br>
+                            </form>
+                        </div>
+                        <div class="col-md-2"></div>
+                    </div>
+                </div>
+
+                <!--         <div class="row" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-lg-3 col-md-4">
+            <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+              <i class="ri-user-fill" style="color: #ffbb2c;"></i>
+              <h3><a href="https://pusbinjfa.bpkp.go.id/web/faq/630ad0069d05ccb10dc65abe/fasilitasi-pengangkatan">Fasilitasi Pengangkatan</a></h3>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+              <i class="ri-user-follow-fill" style="color: #e361ff;"></i>
+              <h3><a href="https://pusbinjfa.bpkp.go.id/web/faq/630ad0069d05ccb10dc65abf/sertifikasi-auditor">Sertifikasi Auditor</a></h3>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+              <i class="ri-draft-fill" style="color: #e80368;"></i>
+              <h3><a href="https://pusbinjfa.bpkp.go.id/web/faq/630ad0069d05ccb10dc65ac0/penilaian-angka-kredit">Penilaian Angka Kredit</a></h3>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+              <i class="ri-computer-line" style="color: #5578ff;"></i>
+              <h3><a href="https://pusbinjfa.bpkp.go.id/konsultasi/detailfaq?layanan_id=5&amp;id_kategori=1&amp;id_subkategori=1">Aplikasi SIBIJAK</a></h3>
+            </div>
+          </div>
+        </div> -->
+
+
+                <div class="row" data-aos="fade-up" data-aos-delay="300">
+                    <div class="col-lg-3 col-md-4">
+                        <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+                            <i class="bi-people-fill" style="color: #ffbb2c;"></i>
+                            <h3><a href="https://pusbinjfa.bpkp.go.id/konsultasi/detailfaq?layanan_id=19">Kebutuhan JFA</a></h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+                            <i class="ri-user-follow-fill" style="color: #e361ff;"></i>
+                            <h3><a href="https://pusbinjfa.bpkp.go.id/konsultasi/detailfaq?layanan_id=20">Pengangkatan JFA</a></h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+                            <i class="ri-draft-fill" style="color: #e80368;"></i>
+                            <h3><a href="https://pusbinjfa.bpkp.go.id/konsultasi/detailfaq?layanan_id=26">Pengembangan Kompetensi</a></h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+                            <i class="bi-pen-fill" style="color: #5578ff;"></i>
+                            <h3><a href="https://pusbinjfa.bpkp.go.id/konsultasi/detailfaq?layanan_id=27">Uji Kompetensi</a></h3>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="row mt-3" data-aos="fade-up" data-aos-delay="300">
+                    <br>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+                            <i class="bi bi-arrow-up-right-square" style="color: #2cff3a;"></i>
+                            <h3><a href="https://pusbinjfa.bpkp.go.id/konsultasi/detailfaq?layanan_id=22">Karir JFA</a></h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+                            <i class="ri-computer-line" style="color: #619eff;"></i>
+                            <h3><a href="https://pusbinjfa.bpkp.go.id/konsultasi/detailfaq?layanan_id=23">Aplikasi Sibijak Bangkom</a></h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="icon-box" style="height: 100px;background-color: white;border: 2px solid #00b4cc;">
+                            <i class="bi bi-house" style="color: #20f4cd;"></i>
+                            <h3><a href="https://pusbinjfa.bpkp.go.id/konsultasi/detailfaq?layanan_id=28">AAIPI</a></h3>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- End FAQ Section -->
+
+
+        <!-- ======= Form Section ======= -->
+        <section id="form" class="form section-bg">
+            <div class="container">
+
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Formulir Konsultasi <i>Online</i></h2>
+                </div>
+
+                <div class="row">
+
+                    <div class="col-lg-1 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="contact-about">
+                            <!--    <h3>Vesperr</h3>
+              <p>Cras fermentum odio eu feugiat. Justo eget magna fermentum iaculis eu non diam phasellus. Scelerisque felis imperdiet proin fermentum leo. Amet volutpat consequat mauris nunc congue.</p>
+              <div class="social-links">
+                <a href="#" class="twitter"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+              </div> -->
+                        </div>
+                    </div>
+
+
+                    <div class="col-lg-10 col-md-12" data-aos="fade-up" data-aos-delay="300" style="border: 2px solid #00b4cc;background-color: #f7fbfe;">
+                        <form class="needs-validation form-prevent" action="https://pusbinjfa.bpkp.go.id/konsultasi/konsul/create1" role="form" name="form" method="POST" enctype="multipart/form-data" novalidate>
+                            <input type="hidden" name="_token" value="d2jpxwn7U5uhkCS2674YuApgIjaZEdXVajom8cHe"> <br>
+                            <div class="create-post-wrapper">
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Nama Penanya*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input name="nama" type="text" class="form-control post-input" placeholder="Tuliskan nama" required></div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Jabatan*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input name="jabatan" type="text" class="form-control post-input" id="inputjabatan" placeholder="Tuliskan jabatan" required></div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Unit Kerja*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input name="unit_kerja" type="text" class="form-control post-input" id="inputunitkerja" placeholder="Tuliskan unit kerja" required></div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Nomor HP (WhatsApp)*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input name="no_hp" type="text" class="form-control post-input" id="inputnohp" placeholder="Tuliskan nomor hp" required>
+                                            <span style="color: #a80000;font-size: 14px;">Mohon pastikan <b>nomor hp sudah benar</b> karena notifikasi akan dikirimkan melalui Whatsapp</span></div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Email*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input name="email" id="email" type="email" class="form-control post-input email2" placeholder="Tuliskan email" required>
+                                            <span style="color: #a80000;font-size: 14px;">Mohon pastikan <b>email sudah benar</b> karena notifikasi akan dikirimkan melalui email</span>
+                                            <span class="error2" style="color: #a80000;font-weight: bold;"></span>
+                                            <span class="error3" style="color: #a80000;font-weight: bold;"></span>
+                                        </div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Jenis Layanan Konsultasi*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><select class="form-control post-input" name="layanan_id" required>
+                                <option value="option_select" disabled selected>Pilih Layanan</option>
+                                                                <option value="26">Pengembangan Kompetensi</option>
+                                                                <option value="27">Uji Kompetensi</option>
+                                                                <option value="19">Formasi Kebutuhan JFA</option>
+                                                                <option value="20">Pengangkatan ke Dalam JFA</option>
+                                                                <option value="22">Karir JFA</option>
+                                                                <option value="28">AAIPI</option>
+                                                                <option value="23">Trouble Aplikasi Sibijak dan Bangkom</option>
+                                                              </select>
+                                            <span style="color: #a80000;font-size: 14px;">Permasalahan yang disampaikan agar sesuai dengan <b>Jenis Layanan Konsultasi</b> yang dipilih. Jika permasalahan lebih dari 1 topik, agar mengajukan formulir konsultasi yang baru.</span>
+                                        </div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Judul Permasalahan*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7">
+                                            <!-- <input name="judul" type="text" class="form-control" id="exampleInputnama" placeholder="Tuliskan judul" required> -->
+                                            <input name="judul" type="text" class="form-control post-input" id="inputjudul" placeholder="Tuliskan Judul" required>
+                                        </div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Detail Permasalahan*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7">
+                                            <!-- <textarea name="details" class="tinymce" id="details"></textarea> -->
+                                            <!-- <span class="error" style="color: #a80000;font-weight: bold;"></span></div> -->
+                                            <!-- <div class="col-md-1"></div> -->
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="row" style="margin-bottom: 10px;">
+                                            <!-- <div class="col-md-1"></div> -->
+                                            <div class="col-md-12">
+                                                <textarea name="details" class="form-control post-input summernote" id="summernote"></textarea>
+                                                <span class="error" style="color: #a80000;font-weight: bold;"></span>
+                                                <!-- <div class="col-md-1"></div> -->
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Code Upload Dokumen -->
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Lampiran Dokumen (Opsional)</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input type="file" name="dokumen" class="form-control" id="dokumen" accept="application/pdf">
+                                            <label style="color:black;font-size: 12px;"><b>*File dalam format PDF dan maksimal size file 2mb</b></label></div>
+                                    </div>
+                                </div>
+
+
+                                <!-- <div class="my-3">
+                <div class="loading">Loading</div>
+                <div class="error-message"></div>
+                <div class="sent-message">Your message has been sent. Thank you!</div>
+              </div> -->
+                                <!-- <div class="text-center"><button type="submit">Send Message</button></div> -->
+                                <hr>
+                                <div style="text-align: center;">
+                                    <label style="color:black;font-size: 12px;"><b>Klik tombol dibawah ini untuk mengirimkan pertanyaan Anda.</b></label>
+                                    <br>
+                                    <label style="color:black;font-size: 12px;"><b>Jawaban akan diberikan dalam waktu 1x24 jam dalam waktu hari kerja sejak pertanyaan terkirim.</b></label>
+                                    <br>
+                                </div>
+                                <div class="text-center">
+                                    <br>
+                                    <button class="btn btn-info btn-lg button-prevent" type="submit" id="submitButton">
+                      <!-- spinner-border adalah component bawaan bootstrap untuk menampilakn roda berputar  -->
+                      <div class="spinner"><i role="status" class="spinner-border spinner-border-sm"></i> Submit </div>
+                      <div class="hide-text">Submit</div>
+                  </button>
+                                </div>
+                                <br>
+                        </form>
+                        </div>
+
+                        <div class="col-lg-1 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="contact-about">
+                                <!--          <h3>Vesperr</h3>
+              <p>Cras fermentum odio eu feugiat. Justo eget magna fermentum iaculis eu non diam phasellus. Scelerisque felis imperdiet proin fermentum leo. Amet volutpat consequat mauris nunc congue.</p>
+              <div class="social-links">
+                <a href="#" class="twitter"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+              </div> -->
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+        </section>
+        <!-- End Contact Section -->
+
+        <!-- ======= Layanan Section ======= -->
+        <section id="services" class="services">
+            <div class="container">
+
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Jenis Layanan Konsultasi</h2>
+                    <p>Berikut adalah beberapa jenis layanan terkait JFA pada Aplikasi Konsultasi <i>Online</i></p>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Formasi Kebutuhan JFA</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="362" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="362" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Pengangkatan ke Dalam JFA</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="748" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="746" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Karir JFA</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="1038" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="1035" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Trouble Aplikasi Sibijak dan Bangkom</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="4060" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="1" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="4" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="4055" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Pengembangan Kompetensi</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="467" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="465" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Uji Kompetensi</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="972" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="4" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="965" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">AAIPI</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="120" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="120" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- End Services Section -->
+    </main>
+    <!-- End #main -->
+
+    <!-- ======= Footer ======= -->
+    <footer id="footer">
+        <div class="container">
+            <div class="row d-flex align-items-center">
+                <div class="col-lg-6 text-lg-left text-center">
+                    <div class="copyright">
+                        &copy; <i>Copyright</i> <strong>Pusbin JFA 2022</strong>.<i> Developed by </i><b>Sibijak DevTeam</b>.
+                    </div>
+                    <div class="credits">
+                        <!-- All the links in the footer should remain intact. -->
+                        <!-- You can delete the links only if you purchased the pro version. -->
+                        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <nav class="footer-links text-lg-right text-center pt-2 pt-lg-0">
+                        <a href="#intro" class="scrollto">Beranda</a>
+                        <a href="#about" class="scrollto">Tentang</a>
+                        <a href="#faq" class="scrollto">FAQ</a>
+                        <a href="#form">Formulir</a>
+                        <a href="http://pusbinjfa.bpkp.go.id">Website Pusbin JFA</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Vendor JS Files -->
+    <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/purecounter/purecounter.js" "></script>
+  <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/aos/aos.js ""></script>
+    <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/bootstrap/js/bootstrap.bundle.min.js" "></script>
+  <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/glightbox/js/glightbox.min.js ""></script>
+    <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/isotope-layout/isotope.pkgd.min.js" "></script>
+  <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/swiper/swiper-bundle.min.js ""></script>
+    <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/vendor/php-email-form/validate.js" "></script>
+
+  <!-- Template Main JS File -->
+  <script src="https://pusbinjfa.bpkp.go.id/konsultasi/vesperassets/js/main.js ""></script>
+
+    <script>
+        $(function() {
+            $('.error').hide();
+            $('#summernote').summernote({
+                placeholder: 'Tuliskan detail permasalahan (Sertakan nama, nip, dan unit kerja)',
+                tabsize: 2,
+                height: 120,
+                toolbar: [
+                    // ['style', ['style']],
+                    ['font', ['bold', 'underline']],
+                    // ['color', ['color']],
+                    ['para', ['ul', 'ol', 'paragraph']]
+                ]
+            });
+
+
+            $(document).on('click', '#submitButton', chkSubmit);
+
+            function chkSubmit() {
+                var msg = $('.summernote').val();
+                var textmsg = $.trim($(msg).text());
+                if (textmsg == '') {
+                    //alert('nogo');
+                    $('.error').show();
+                    $('.error').html('Mohon untuk mengisi detail permasalahan');
+                    return false;
+                } else {
+                    //alert(textmsg);
+                    $('.error').hide();
+                    $('.error').html('');
+                }
+            }
+        });
+    </script>
+
+    <script>
+        let postBtn = document.querySelector('.button-prevent');
+        let wrapper = document.querySelector('.create-post-wrapper');
+        let inputs = [...wrapper.querySelectorAll('.post-input')];
+
+        function validate() {
+            let isIncomplete = inputs.some(input => !input.value);
+            postBtn.disabled = isIncomplete;
+            postBtn.style.cursor = isIncomplete ? 'not-allowed' : 'pointer';
+        }
+        wrapper.addEventListener('input', validate);
+        validate();
+    </script>
+
+    <script>
+        $(function() {
+            // $('.error2').hide();
+            $('.error3').hide();
+            $(document).on('click', '#submitButton', ValidateEmail);
+
+            function ValidateEmail() {
+                const email = document.querySelector('.email'),
+                    inputEmail = document.querySelector('#email'),
+                    formatEmail = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+
+                if (inputEmail.value.match(formatEmail)) {
+                    // $('.error2').hide();
+                    // $('.error2').html('');
+                    $('.error3').hide();
+                    $('.error3').html('');
+                } else {
+                    // $('.error2').hide();
+                    $('.error3').show();
+                    $('.error3').html('Mohon untuk mengisi format email dengan benar');
+                    return false;
+                }
+            }
+        });
+    </script>
+
+    <script>
+        // jika form-prevent disubmit maka disable button-prevent dan tampilkan spinner
+        (function() {
+            $('.form-prevent').on('submit', function() {
+                $('.button-prevent').attr('disabled', 'true');
+                $('.spinner').show();
+                $('.hide-text').hide();
+            })
+        })();
+    </script>
+
+</body>
+
+</html>
